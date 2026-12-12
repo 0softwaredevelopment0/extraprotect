@@ -2,4 +2,4 @@ before_install:
   - sdk install java 25-tem
   - sdk use java 25-tem
 install:
-  - mvn -B -DskipTests install
+  - ./gradlew -B -x test publishToMavenLocal

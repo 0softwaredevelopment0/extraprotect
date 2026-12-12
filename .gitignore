@@ -1,12 +1,12 @@
-**/target/
+.gradle/
+**/build/
 /test_run/
+test_run/
 .idea*
-**/*.iml
+*.iml
 .classpath
 .project
 *.bat
-test_run/
-dependency-reduced-pom.xml
+!gradlew.bat
 /AuxProtect_Private
 /AuxProtect_Private*
-.flattened-pom.xml

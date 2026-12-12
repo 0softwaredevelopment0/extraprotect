@@ -3,7 +3,8 @@ Wiki: https://github.com/ks-hl/AuxProtect/wiki
 Setup, commands, permissions and database guides (including /ap import and /ap export) are on the wiki.
 
 ## Building
-Building needs JDK 25 (`mvn clean package`). The plugin itself runs on Java 17 or newer.
+Building needs JDK 25 (`./gradlew build`; on Windows `gradlew.bat build`). The plugin itself runs on Java 17 or newer.
+The shaded jar lands in `AuxProtect_Package/build/libs/AuxProtect-<version>.jar`.
 
 ## API
 [![](https://jitpack.io/v/ks-hl/AuxProtect.svg)](https://jitpack.io/#ks-hl/AuxProtect)
