@@ -49,6 +49,13 @@ compileOnly 'com.github.ks-hl.AuxProtect:AuxProtect_Spigot:2.0'
 Thank you for considering helping out. :)
 Please base any PRs off of the `develop` branch.
 
+## License
+
+This project is licensed under the GNU Affero General Public License
+v3.0 (see [LICENSE.md](LICENSE.md)). It is a fork of <Upstream Name>,
+originally licensed under the Artistic License 2.0
+(see [COPYING.md](COPYING.md)).
+
 ### Formatting
 
 - Ask, before you work on a PR, if the change is something I would implement. I don't want you to waste time if it's not
