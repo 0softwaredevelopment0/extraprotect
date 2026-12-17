@@ -52,8 +52,8 @@ Please base any PRs off of the `develop` branch.
 ## License
 
 This project is licensed under the GNU Affero General Public License
-v3.0 (see [LICENSE.md](LICENSE.md)). It is a fork of <Upstream Name>,
-originally licensed under the Artistic License 2.0
+v3.0 (see [LICENSE.md](LICENSE.md)). It is a fork of AuxProtect,
+originally licensed under the MIT license
 (see [COPYING.md](COPYING.md)).
 
 ### Formatting
