@@ -4,6 +4,7 @@ import dev.heliosares.auxprotect.core.IAuxProtect;
 import dev.heliosares.auxprotect.core.PlatformType;
 import dev.heliosares.auxprotect.utils.TestPlugin;
 import dev.kshl.kshlib.function.ConnectionFunction;
+import org.junit.Assume;
 import org.junit.Test;
 
 import java.io.ByteArrayInputStream;
@@ -229,6 +230,10 @@ public class TestSQLManager {
 
     @Test
     public void applyTempStoreDirectory_uncreatableFolder_doesNotThrow() throws Exception {
+        // /dev/null is only an uncreatable path on Unix; on Windows it is an ordinary relative path,
+        // so the assumption behind this test does not hold there.
+        Assume.assumeFalse("Unix-only /dev/null path",
+                System.getProperty("os.name").toLowerCase().contains("windows"));
         File file = new File(MigrationFixtures.newDirectory(), "tempstore-bad.db");
         try (TestPlugin plugin = new TestPlugin(null, null, null, file, null, null)) {
             File before = new File(readTempStoreDirectory(file));
