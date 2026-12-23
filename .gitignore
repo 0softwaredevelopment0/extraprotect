@@ -1,5 +1,6 @@
 .gradle/
 **/build/
+**/bin/
 /test_run/
 test_run/
 .idea*
